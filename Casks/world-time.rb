@@ -7,7 +7,7 @@ cask "world-time" do
   desc "Menu bar and Dock clock for checking time in other timezones"
   homepage "https://gitsambhal.github.io/world-time/"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "WorldTime.app"
 
