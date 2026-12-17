@@ -1,6 +1,6 @@
 cask "next-meeting" do
-  version "1.0.1"
-  sha256 "d6c659bbfd38d1703720f5dfcea7caf93855e58f7357c132635f11644eee51be"
+  version "1.0.2"
+  sha256 "1a083ed374589e1c1bb5fbb7b42c5cdef9b9d525708e3d3686110fa3de2f414b"
 
   url "https://github.com/gitSambhal/next-meeting/releases/download/v#{version}/Next-Meeting.zip"
   name "Next Meeting"
