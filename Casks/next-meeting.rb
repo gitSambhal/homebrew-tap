@@ -12,14 +12,14 @@ cask "next-meeting" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Next Meeting.app"
 
   # The app is not notarized. Remove the quarantine flag so it opens without a warning.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Next Meeting.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Next Meeting.app"]
   end
 
   zap trash: "~/Library/Preferences/app.nextmeeting.menubar.plist"
