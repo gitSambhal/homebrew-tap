@@ -1,9 +1,9 @@
 cask "world-time" do
-  version "1.1.0"
-  sha256 "e656895ed4072418446876f92cb9b4093a819aad20f4917f060626332b4cb177"
+  version "1.1.1"
+  sha256 "89ec7c8ff966527d25b07fa0c0ae559bca060f7b108773f390e6b2a7d0181787"
 
   url "https://github.com/gitSambhal/world-time/releases/download/v#{version}/WorldTime-#{version}.zip"
-  name "World Time"
+  name "Suhail Akhtar's World Time"
   desc "Menu bar and Dock clock for checking time in other timezones"
   homepage "https://gitsambhal.github.io/world-time/"
 
