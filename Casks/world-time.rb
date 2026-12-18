@@ -1,6 +1,6 @@
 cask "world-time" do
-  version "1.0.1"
-  sha256 "693c2c6f8fa40b74ec5247f37cedf86d5c73fdd867da4d657107e94572d438c5"
+  version "1.1.0"
+  sha256 "e656895ed4072418446876f92cb9b4093a819aad20f4917f060626332b4cb177"
 
   url "https://github.com/gitSambhal/world-time/releases/download/v#{version}/WorldTime-#{version}.zip"
   name "World Time"
