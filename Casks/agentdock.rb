@@ -1,6 +1,6 @@
 cask "agentdock" do
-  version "1.1.0"
-  sha256 "fcaacd658e2a8fbcb963a3003f3b8dfe4ffc2e22d5dc6ebddaa866b43e2cd349"
+  version "1.1.1"
+  sha256 "75719919ab54999c3edd066829088f0558716207ba2434bf6f99ecf2b8571924"
 
   url "https://github.com/gitSambhal/agentdock/releases/download/v#{version}/AgentDock.dmg"
   name "Suhail Akhtar's AgentDock"
